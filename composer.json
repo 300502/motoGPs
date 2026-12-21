@@ -1,0 +1,21 @@
+{
+    "name": "zzz/rider-core-app",
+    "description": "Proyecto base con RiderCore",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "vlucas/phpdotenv": "^5.5",
+        "league/plates": "^3.6",
+        "illuminate/database": "^13.34"
+    },
+    "autoload": {
+        "psr-4": {
+            "RiderCore\\": "rider_core/",
+            "App\\": "app/"
+        },
+        "files": [
+            "rider_core/Helpers.php"
+        ]
+    }
+}
